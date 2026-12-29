@@ -2,7 +2,7 @@
 
 > *Ask questions. Get answers grounded in real data — for anyone.*
 
-A production-ready **Retrieval-Augmented Generation** API that transforms raw text profiles into a queryable personal intelligence layer. Submit documents via API, query by user, and get grounded answers — no cloud, no data leaving your machine.
+A local **Retrieval-Augmented Generation** API that transforms raw text profiles into a queryable personal intelligence layer. Submit documents via API, query by user, and get grounded answers — no cloud, no data leaving your machine.
 
 ---
 
@@ -26,7 +26,7 @@ GET /ask?question=...&user=...  →  Retrieve  →  Augment Prompt  →  Ollama 
 2. **Retrieve** — At query time, the API fetches the most semantically relevant chunks — optionally filtered to a specific user
 3. **Generate** — Those chunks are injected into the prompt context before the LLM ever generates a word
 
-No guessing. No hallucination. Every answer traces back to submitted source data.
+Every answer traces back to submitted source data.
 
 ---
 
